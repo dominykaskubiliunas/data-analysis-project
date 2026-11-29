@@ -1,6 +1,9 @@
 # Data Analysis Project
 
-Analysis of the breast cancer dataset (`breast_cancer/data.csv`) in the Jupyter notebook `data_analysis_project.ipynb`, using pandas, scikit-learn and PyTorch.
+How to set up the local environment for this project. Once it is set up, see:
+
+- [Using the notebook](docs/notebook.md)
+- [Using main.py](docs/main.md)
 
 ## Requirements
 
