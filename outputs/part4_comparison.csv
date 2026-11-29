@@ -1,0 +1,10 @@
+,Neural network (PCA),Logistic regression (Part 2),Logistic regression (PCA)
+Accuracy,0.9737,0.9649,0.9825
+Precision (malignant),0.9535,0.975,0.9762
+Recall (malignant),0.9762,0.9286,0.9762
+F1 (malignant),0.9647,0.9512,0.9762
+ROC-AUC,0.9964,0.996,0.998
+Average precision,0.9951,0.9943,0.997
+Log loss,0.071,0.0773,0.0621
+False negatives,1.0,3.0,1.0
+False positives,2.0,1.0,1.0
